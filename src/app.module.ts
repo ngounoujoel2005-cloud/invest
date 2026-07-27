@@ -31,7 +31,7 @@ import { WithdrawalRequestsModule } from './withdrawal-requests/withdrawal-reque
         password: config.get('DB_PASS'),
         database: config.get('DB_NAME'),
         entities: [__dirname + '/**/*.entity{.ts,.js}'],
-        synchronize: config.get('NODE_ENV') !== 'production',
+        synchronize: true,
       }),
     }),
     AuthModule,
